@@ -141,6 +141,21 @@ jobs:
             klayout -b -r tt-multiplexer/ol2/tt_top/gds_short_check.py \
               -rd gds_in=$OAS -rd report_out=foundry_submission/gds_short_check.json"
 
+      # Magic's stream-out leaves ~1300 internal net-name texts (_0137_,
+      # top_I.branch\[0\]...vdpwr) on the metal drawing layers of the top
+      # cell, which every viewer draws across the die. The short check above
+      # names the supply nets from them, so drop them only now, as the last
+      # step. Pin labels (x/10) and all shapes are kept.
+      - name: Strip internal net labels
+        run: |
+          for f in foundry_submission/gds/*.gds foundry_submission/oas/*.oas; do
+            [ -f "$f" ] || continue
+            nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "\
+              klayout -b -r tt-multiplexer/ol2/tt_top/strip_net_labels.py \
+                -rd gds_in=$f -rd gds_out=$f.stripped.${f##*.}" && \
+            mv "$f.stripped.${f##*.}" "$f"
+          done
+
       - name: Print build summary
         run: |
           OAS_FILE=foundry_submission/oas/*.oas
