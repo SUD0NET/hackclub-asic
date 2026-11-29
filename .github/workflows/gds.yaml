@@ -53,6 +53,35 @@ jobs:
       - name: Update caravel configuration
         run: python ./tt/configure.py --update-shuttle
 
+      - name: Reserve common SRAM macro slot
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+
+          path = Path("tt-multiplexer/cfg/modules_placed.yaml")
+          data = yaml.safe_load(path.read_text())
+          modules = data.setdefault("modules", [])
+          if any(module.get("name") == "common_sram" for module in modules):
+              raise SystemExit("common_sram slot already exists")
+          modules.insert(0, {
+              "name": "common_sram",
+              "x": 0,
+              "y": 12,
+              "width": 4,
+              "height": 4,
+              "pg_vdd": False,
+              "pg_vaa": False,
+              "analog": {},
+              "uses_sram": False,
+              "common_sram": True,
+          })
+          path.write_text(yaml.safe_dump(data, sort_keys=False))
+          print("Reserved common_sram at mux 9, block 6 (4x4)")
+          PY
+          cd tt-multiplexer
+          ./py/gen_tt_user_module.py rtl/tt_user_module.v.mak cfg/modules_placed.yaml > rtl/tt_user_module.v
+
       - name: Install Nix and configure FOSSi cache
         uses: cachix/install-nix-action@v31
         with:
@@ -96,6 +125,21 @@ jobs:
 
       - name: Create foundry submission directory
         run: python ./tt/configure.py --create-foundry-submission
+
+      # The foundry density rules (DCF.1a, PL.8, Mx.4) need dummy COMP,
+      # Poly2 and metal fill, which neither the tt_top flow nor the
+      # submission step inserted (87 density errors in the precheck). Use the
+      # PDK's own fill script, then re-run the GDS short check on the filled
+      # layout: fill is floating metal and must not touch any net.
+      - name: Insert density fill
+        run: |
+          OAS=$(ls foundry_submission/oas/*.oas)
+          nix-shell $GITHUB_WORKSPACE/tt-multiplexer/shell.nix --run "\
+            klayout -b -zz -r $PDK_ROOT/$PDK/libs.tech/klayout/tech/scripts/fill_all.rb \
+              -rd input=$OAS -rd output=$OAS.filled.oas && \
+            mv $OAS.filled.oas $OAS && \
+            klayout -b -r tt-multiplexer/ol2/tt_top/gds_short_check.py \
+              -rd gds_in=$OAS -rd report_out=foundry_submission/gds_short_check.json"
 
       - name: Print build summary
         run: |
