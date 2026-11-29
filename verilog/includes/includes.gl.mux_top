@@ -1,6 +1,7 @@
 -v $(FOUNDRY_SUBMISSION)/verilog/gl/tt_gf_wrapper.v
 -v $(TT_GL_VERILOG)/tt_ctrl.v
 -v $(TT_GL_VERILOG)/tt_mux.v
+-v $(TT_GL_VERILOG)/SP6TSRAM256x32.v
 -v $(TT_GL_VERILOG)/tt_um_chip_rom.v
 -v $(TT_GL_VERILOG)/tt_pg_3v3_hp_1.v
 -v $(TT_GL_VERILOG)/tt_pg_3v3_hp_2.v
