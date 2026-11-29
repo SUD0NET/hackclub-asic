@@ -1,0 +1,49 @@
+132. Printing statistics.
+
+=== tt_um_frai3mega_prng_spi ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      352        - wires
+      387        - wire bits
+       89        - public wires
+      124        - public wire bits
+        8        - ports
+       43        - port bits
+      368 1.01E+04 cells
+        5   87.808   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       21  460.992   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       27  474.163   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        2   61.466   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+        1   19.757   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       36  316.109   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+       80 5.09E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        6  197.568   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       38  417.088   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       14   215.13   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        1   19.757   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       15  197.568   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+        6   105.37   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       10   219.52   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       16  280.986   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+        9  197.568   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        4   105.37   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        7  122.931   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
+       22  193.178   gf180mcu_fd_sc_mcu7t5v0__tiel
+        1   28.538   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       16  421.478   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        5  252.448   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_frai3mega_prng_spi': 10097.920000
+     of which used for sequential elements: 5092.864000 (50.43%)
+
