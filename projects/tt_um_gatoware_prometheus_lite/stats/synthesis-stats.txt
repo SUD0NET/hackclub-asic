@@ -1,51 +1,55 @@
-165. Printing statistics.
+167. Printing statistics.
 
 === tt_um_gatoware_prometheus_lite ===
 
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-     1054        - wires
-     1089        - wire bits
-      119        - public wires
-      154        - public wire bits
+     1824        - wires
+     1859        - wire bits
+      220        - public wires
+      255        - public wire bits
         8        - ports
        43        - port bits
-     1070 2.49E+04 cells
-       30  526.848   gf180mcu_fd_sc_mcu7t5v0__and2_1
-       10   219.52   gf180mcu_fd_sc_mcu7t5v0__and3_1
-        3   72.442   gf180mcu_fd_sc_mcu7t5v0__and4_1
-       11  241.472   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
-      107 1.88E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
-       17  410.502   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
-       10  307.328   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
-       25   493.92   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-       81  711.245   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
-      111 7.07E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
-       22  724.416   gf180mcu_fd_sc_mcu7t5v0__mux2_2
-       17 1.19E+03   gf180mcu_fd_sc_mcu7t5v0__mux4_1
-      167 1.83E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
-       39   599.29   gf180mcu_fd_sc_mcu7t5v0__nand3_1
-       14  276.595   gf180mcu_fd_sc_mcu7t5v0__nand4_1
-      104 1.37E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
-       12  210.739   gf180mcu_fd_sc_mcu7t5v0__nor3_1
-       14  307.328   gf180mcu_fd_sc_mcu7t5v0__nor4_1
-       11  241.472   gf180mcu_fd_sc_mcu7t5v0__oai211_1
-       81  1422.49   gf180mcu_fd_sc_mcu7t5v0__oai21_1
-        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai221_1
-       40   878.08   gf180mcu_fd_sc_mcu7t5v0__oai22_1
-        5  120.736   gf180mcu_fd_sc_mcu7t5v0__oai31_1
-        6  158.054   gf180mcu_fd_sc_mcu7t5v0__oai32_1
-        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai33_1
-       21  368.794   gf180mcu_fd_sc_mcu7t5v0__or2_1
-        3   65.856   gf180mcu_fd_sc_mcu7t5v0__or3_1
-        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
-        8   70.246   gf180mcu_fd_sc_mcu7t5v0__tieh
-       17  485.139   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
-        4  210.739   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
-       55 1.45E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
-       13  656.365   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+     1819 3.97E+04 cells
+       61 1.07E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       10  241.472   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       48 1.05E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      118 2.07E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       51 1.23E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        3   92.198   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       70 1.38E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+      118 1.04E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      164 1.04E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       24  790.272   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       18 1.26E+03   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      248 2.72E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+      111  1705.67   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       40  790.272   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      230 3.03E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       42  737.587   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       16  351.232   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       34  746.368   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      151 2.65E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       25   658.56   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        4  131.712   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        8  210.739   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       34  597.094   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        8  175.616   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        8  210.739   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       28  245.862   gf180mcu_fd_sc_mcu7t5v0__tiel
+       26  741.978   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        3  158.054   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       66 1.74E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        9  454.406   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+        3        -   gf180mcu_ocd_ip_sram__sram1024x8m8wm1
 
-   Chip area for module '\tt_um_gatoware_prometheus_lite': 24900.153600
-     of which used for sequential elements: 7066.348800 (28.38%)
+   Area for cell type \gf180mcu_ocd_ip_sram__sram1024x8m8wm1 is unknown!
+
+   Chip area for module '\tt_um_gatoware_prometheus_lite': 39654.092800
+     of which used for sequential elements: 10440.371200 (26.33%)
 
