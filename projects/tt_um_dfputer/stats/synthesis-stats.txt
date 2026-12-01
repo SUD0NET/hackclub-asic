@@ -1,0 +1,53 @@
+162. Printing statistics.
+
+=== tt_um_dfputer ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1311        - wires
+     1346        - wire bits
+      207        - public wires
+      242        - public wire bits
+        8        - ports
+       43        - port bits
+     1320  3.3E+04 cells
+       26  456.602   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       48 1.05E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      123 2.16E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       26  627.827   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        3   92.198   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       34  671.731   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        7   92.198   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      153 1.34E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      198 1.26E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       11  362.208   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       37  2.6E+03   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      154 1.69E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       40  614.656   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        8  158.054   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      111 1.46E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       24  421.478   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       30   658.56   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      124 2.18E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        3   79.027   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       86 1.89E+03   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        3   72.442   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        5  131.712   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       18  316.109   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        5  142.688   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       26  684.902   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        1    50.49   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+        1        -   gf180mcu_ocd_ip_sram__sram256x8m8wm1
+
+   Area for cell type \gf180mcu_ocd_ip_sram__sram256x8m8wm1 is unknown!
+
+   Chip area for module '\tt_um_dfputer': 32987.270400
+     of which used for sequential elements: 12604.838400 (38.21%)
+
