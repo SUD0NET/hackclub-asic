@@ -1,0 +1,53 @@
+150. Printing statistics.
+
+=== tt_um_wilrakov_wilarch ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2056        - wires
+     2091        - wire bits
+      480        - public wires
+      515        - public wire bits
+        8        - ports
+       43        - port bits
+     2072 6.52E+04 cells
+       51  895.642   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       17  410.502   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       74  1.3E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       52 1.26E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       70 2.15E+03   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+      136 2.69E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       12  158.054   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       69  605.875   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      256 1.63E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+      211 1.57E+04   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
+        5  395.136   gf180mcu_fd_sc_mcu7t5v0__dffsnq_1
+      331 1.09E+04   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      252 2.77E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       56  860.518   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       40  790.272   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      108  1422.49   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       39  684.902   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       35   768.32   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      129 2.27E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        4   105.37   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       12  289.766   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       17  298.547   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       10   219.52   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        5  131.712   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        6   52.685   gf180mcu_fd_sc_mcu7t5v0__tieh
+        4   35.123   gf180mcu_fd_sc_mcu7t5v0__tiel
+        4   114.15   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       24  632.218   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        1    50.49   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_wilrakov_wilarch': 65232.563200
+     of which used for sequential elements: 32440.665600 (49.73%)
+
