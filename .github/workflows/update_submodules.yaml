@@ -13,12 +13,21 @@ jobs:
         with:
           submodules: recursive
 
-      - name: update submodules
-        run: git submodule update --remote --init --recursive --no-single-branch  -- tt tt-multiplexer
+      - name: Pull latest main from tt-support-tools and tt-multiplexer
+        run: |
+          git -C tt fetch --depth=1 https://github.com main
+          git -C tt checkout FETCH_HEAD
 
-      - name: push commit
+          git -C tt-multiplexer fetch --depth=1 https://github.com main
+          git -C tt-multiplexer checkout FETCH_HEAD
+
+          git config -f .gitmodules submodule.tt.branch main
+          git config -f .gitmodules submodule.tt-multiplexer.branch main
+          git submodule sync
+
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add .
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update submodules to latest" && git push)
+          git config user.email "github-actions[bot]@://github.com"
+          git add .gitmodules tt tt-multiplexer
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update tt and tt-multiplexer to latest main" && git push)
