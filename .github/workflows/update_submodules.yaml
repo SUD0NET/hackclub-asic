@@ -1,4 +1,4 @@
-name: update submodules
+name: Update Submodules
 on:
   workflow_dispatch:
 
@@ -13,21 +13,20 @@ jobs:
         with:
           submodules: recursive
 
-      - name: Pull latest main from tt-support-tools and tt-multiplexer
+      - name: Pull latest tt and tt-multiplexer
         run: |
-          git -C tt fetch --depth=1 https://github.com main
+          git -C tt fetch --depth=1 https://github.com/TinyTapeout/tt-support-tools main
           git -C tt checkout FETCH_HEAD
 
-          git -C tt-multiplexer fetch --depth=1 https://github.com main
+          git -C tt-multiplexer fetch --depth=1 https://github.com/TinyTapeout/tt-multiplexer dev-gf180mcuD
           git -C tt-multiplexer checkout FETCH_HEAD
 
-          git config -f .gitmodules submodule.tt.branch main
-          git config -f .gitmodules submodule.tt-multiplexer.branch main
+          git config -f .gitmodules submodule.tt-multiplexer.branch dev-gf180mcuD
           git submodule sync
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@://github.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add .gitmodules tt tt-multiplexer
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update tt and tt-multiplexer to latest main" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update tt and tt-multiplexer" && git push)
