@@ -1,0 +1,52 @@
+214. Printing statistics.
+
+=== tt_um_vga_flappy_bird ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1440        - wires
+     1475        - wire bits
+      136        - public wires
+      171        - public wire bits
+        8        - ports
+       43        - port bits
+     1457 3.06E+04 cells
+        1        -   art
+       49  860.518   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       17  373.184   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       12  289.766   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       28  614.656   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       93 1.63E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       26  627.827   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       37  731.002   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      117 1.03E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      128 8.15E+03   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       11  362.208   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      245  2689.12   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       68 1.04E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       25   493.92   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      141 1.86E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       48  842.957   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       16  351.232   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       33  724.416   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      122 2.14E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       22  482.944   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       22  531.238   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        9  237.082   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       23  403.917   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        7  153.664   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        5  131.712   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       16  140.493   gf180mcu_fd_sc_mcu7t5v0__tiel
+        7  199.763   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+      109 2.87E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        7  353.427   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Area for cell type \art is unknown!
+
+   Chip area for module '\tt_um_vga_flappy_bird': 30649.382400
+     of which used for sequential elements: 8148.582400 (26.59%)
+
