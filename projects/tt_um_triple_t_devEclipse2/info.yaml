@@ -8,16 +8,17 @@ project:
   clock_hz:     50000000  # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 340x160 uM.
-  tiles: "4x6"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+  tiles: "4x4"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
   # analog_pins: 2
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
   top_module:  "tt_um_triple_t_devEclipse2"
+
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
-    - "main/tt_um_triple_t_devEclipse2.v"
+    - "main/triple_t_devEclipse2.v"
     - "main/standalone/brains.v"
     - "main/alu/native_wrapper_sim.v"
     - "main/standalone/octalram_opi_ctrl.v"
@@ -34,6 +35,7 @@ project:
     - "main/alu/simulated/tritwise_1.v"
     - "main/alu/simulated/tritwise_2.v"
     - "main/alu/simulated/tritwise_3.v"
+    - "silicon_art_macro_m4.v"
   analog_pins: 0
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).

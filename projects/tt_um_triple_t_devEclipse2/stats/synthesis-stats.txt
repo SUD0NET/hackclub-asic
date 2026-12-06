@@ -1,54 +1,79 @@
-188. Printing statistics.
+181. Printing statistics.
 
 === tt_um_triple_t_devEclipse2 ===
 
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-    20724        - wires
-    20759        - wire bits
-     1479        - public wires
-     1514        - public wire bits
+    14176        - wires
+    14211        - wire bits
+     1304        - public wires
+     1339        - public wire bits
         8        - ports
        43        - port bits
-    20740 4.33E+05 cells
-      198 3.48E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
-       58 1.27E+03   gf180mcu_fd_sc_mcu7t5v0__and3_1
-       53 1.28E+03   gf180mcu_fd_sc_mcu7t5v0__and4_1
-      567 1.24E+04   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
-     1573 2.76E+04   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
-      770 1.86E+04   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
-      204 6.27E+03   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
-     1219 2.41E+04   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-        4   52.685   gf180mcu_fd_sc_mcu7t5v0__buf_1
-     1092 9.59E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
-     1474 9.38E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+    14192 2.72E+05 cells
+       89 1.56E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        5   98.784   gf180mcu_fd_sc_mcu7t5v0__and2_2
+       17  373.184   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        1   24.147   gf180mcu_fd_sc_mcu7t5v0__and3_2
+       19  458.797   gf180mcu_fd_sc_mcu7t5v0__and4_1
+      215  4719.68   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+        3  111.955   gf180mcu_fd_sc_mcu7t5v0__aoi211_2
+        2  158.054   gf180mcu_fd_sc_mcu7t5v0__aoi211_4
+     1053 1.85E+04   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       17  485.139   gf180mcu_fd_sc_mcu7t5v0__aoi21_2
+       12  632.218   gf180mcu_fd_sc_mcu7t5v0__aoi21_4
+      255 6.16E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        3  151.469   gf180mcu_fd_sc_mcu7t5v0__aoi221_2
+      280 5.53E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+      328 4.32E+03   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        8  140.493   gf180mcu_fd_sc_mcu7t5v0__buf_2
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__buf_3
+        8  245.862   gf180mcu_fd_sc_mcu7t5v0__buf_4
+        4  228.301   gf180mcu_fd_sc_mcu7t5v0__buf_8
+        3   39.514   gf180mcu_fd_sc_mcu7t5v0__clkbuf_1
+     1575 1.38E+04   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        3   39.514   gf180mcu_fd_sc_mcu7t5v0__clkinv_2
+        2   35.123   gf180mcu_fd_sc_mcu7t5v0__clkinv_3
+        1   39.514   gf180mcu_fd_sc_mcu7t5v0__clkinv_8
+     1291 8.22E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
         2  149.274   gf180mcu_fd_sc_mcu7t5v0__dffrnq_1
-      100   3292.8   gf180mcu_fd_sc_mcu7t5v0__mux2_2
-      174 1.22E+04   gf180mcu_fd_sc_mcu7t5v0__mux4_1
-     3942 4.33E+04   gf180mcu_fd_sc_mcu7t5v0__nand2_1
-      897 1.38E+04   gf180mcu_fd_sc_mcu7t5v0__nand3_1
-      310 6.12E+03   gf180mcu_fd_sc_mcu7t5v0__nand4_1
-     2153 2.84E+04   gf180mcu_fd_sc_mcu7t5v0__nor2_1
-      231  4056.73   gf180mcu_fd_sc_mcu7t5v0__nor3_1
-       53 1.16E+03   gf180mcu_fd_sc_mcu7t5v0__nor4_1
-     1875    41160   gf180mcu_fd_sc_mcu7t5v0__oai211_1
-     1827 3.21E+04   gf180mcu_fd_sc_mcu7t5v0__oai21_1
-      619 1.63E+04   gf180mcu_fd_sc_mcu7t5v0__oai221_1
-        5   164.64   gf180mcu_fd_sc_mcu7t5v0__oai222_1
-      446 9.79E+03   gf180mcu_fd_sc_mcu7t5v0__oai22_1
-       88 2.12E+03   gf180mcu_fd_sc_mcu7t5v0__oai31_1
-      109 2.87E+03   gf180mcu_fd_sc_mcu7t5v0__oai32_1
-       19  625.632   gf180mcu_fd_sc_mcu7t5v0__oai33_1
-      254 4.46E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
-       41  900.032   gf180mcu_fd_sc_mcu7t5v0__or3_1
-       14  368.794   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        1   28.538   gf180mcu_fd_sc_mcu7t5v0__dlya_2
+      257 2.26E+03   gf180mcu_fd_sc_mcu7t5v0__inv_1
+       23  302.938   gf180mcu_fd_sc_mcu7t5v0__inv_2
+        7  122.931   gf180mcu_fd_sc_mcu7t5v0__inv_3
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__inv_4
+        2   79.027   gf180mcu_fd_sc_mcu7t5v0__inv_8
+     3940 4.32E+04   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+      133 2.63E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_2
+       17  597.094   gf180mcu_fd_sc_mcu7t5v0__nand2_4
+      919 1.41E+04   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       24  684.902   gf180mcu_fd_sc_mcu7t5v0__nand3_2
+        2   114.15   gf180mcu_fd_sc_mcu7t5v0__nand3_4
+      154 3.04E+03   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+        2   70.246   gf180mcu_fd_sc_mcu7t5v0__nand4_2
+      956 1.26E+04   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       38  834.176   gf180mcu_fd_sc_mcu7t5v0__nor2_2
+       22  869.299   gf180mcu_fd_sc_mcu7t5v0__nor2_4
+       95 1.67E+03   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       32  702.464   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+      673 1.48E+04   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+     1147 2.01E+04   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        6  197.568   gf180mcu_fd_sc_mcu7t5v0__oai21_2
+        1    59.27   gf180mcu_fd_sc_mcu7t5v0__oai21_4
+      147 3.87E+03   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+      165  3622.08   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       38  917.594   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       45 1.19E+03   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       99 1.74E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       14  307.328   gf180mcu_fd_sc_mcu7t5v0__or2_2
+       18  395.136   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        8  210.739   gf180mcu_fd_sc_mcu7t5v0__or4_1
         1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
-       74 2.11E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
-       15  790.272   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
-      243  6.4E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
-       36 1.82E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+        2   57.075   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+        1   39.514   gf180mcu_fd_sc_mcu7t5v0__xor2_2
 
-   Chip area for module '\tt_um_triple_t_devEclipse2': 432930.758400
-     of which used for sequential elements: 93985.292800 (21.71%)
+   Chip area for module '\tt_um_triple_t_devEclipse2': 271884.300800
+     of which used for sequential elements: 82335.366400 (30.28%)
 
