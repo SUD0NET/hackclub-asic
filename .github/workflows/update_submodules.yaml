@@ -18,10 +18,10 @@ jobs:
           git -C tt fetch --depth=1 https://github.com/TinyTapeout/tt-support-tools main
           git -C tt checkout FETCH_HEAD
 
-          git -C tt-multiplexer fetch --depth=1 https://github.com/TinyTapeout/tt-multiplexer dev-gf180mcuD
+          git -C tt-multiplexer fetch --depth=1 https://github.com/TinyTapeout/tt-multiplexer ttgf26c
           git -C tt-multiplexer checkout FETCH_HEAD
 
-          git config -f .gitmodules submodule.tt-multiplexer.branch dev-gf180mcuD
+          git config -f .gitmodules submodule.tt-multiplexer.branch ttgf26c
           git submodule sync
 
       - name: Commit and push
