@@ -1,0 +1,56 @@
+# Tiny Tapeout project information
+project:
+  title:        "Conway's Game of Life (w/ 16x16 WS2812B)"      # Project title
+  author:       "Madhav Garg"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "It's a 16x16 toroidal Conway's Game of Life driving a chain of 256 WS2812B RGB LEDs."      # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     8000000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 340x160 uM.
+  tiles: "3x2"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_GOL"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "RC_DELAY"
+  ui[1]: "PLAY"
+  ui[2]: "BRIGHTNESS_1"
+  ui[3]: "BRIGHTNESS_2"
+  ui[4]: "SPEED_1"
+  ui[5]: "SPEED_2"
+  ui[6]: "LEFT_DATA_IN"
+  ui[7]: "RIGHT_DATA_IN"
+
+  # Outputs
+  uo[0]: "LED_DRIVE"
+  uo[1]: "UP_DATA_OUT"
+  uo[2]: "DOWN_DATA_OUT"
+  uo[3]: "LEFT_DATA_OUT"
+  uo[4]: "RIGHT_DATA_OUT"
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: ""
+
+  # Bidirectional pins
+  uio[0]: "SYNC"
+  uio[1]: "UP_DATA_IN"
+  uio[2]: "DOWN_DATA_IN"
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6

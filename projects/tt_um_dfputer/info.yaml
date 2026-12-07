@@ -1,0 +1,49 @@
+yaml_version: 6
+
+project:
+  title:        "Dufocklian Puter"
+  author:       "Asad Patwekar"
+  discord:      "asadpetwalker"
+  description:  "8-bit CPU"
+  language:     "Verilog"
+  clock_hz:     50000000
+
+  tiles:        "2x2"
+
+  top_module:   "tt_um_dfputer"
+
+  source_files:
+    - "project.v"
+    - "dfcu.v"
+    - "spitrans.v"
+
+pinout:
+  ui[0]: "Regdest [3]"
+  ui[1]: "Regdest [2]"
+  ui[2]: "Regdest [1]"
+  ui[3]: "Regdest [0]"
+  ui[4]: "Opcode [3]"
+  ui[5]: "Opcode [2]"
+  ui[6]: "Opcode [1]"
+  ui[7]: "Opcode [0]"
+
+  uo[0]: "GPIO Out [0]"
+  uo[1]: "GPIO Out [1]"
+  uo[2]: "GPIO Out [2]"
+  uo[3]: "GPIO Out [3]"
+  uo[4]: "GPIO Out [4]"
+  uo[5]: "GPIO Out [5]"
+  uo[6]: "GPIO Out [6]"
+  uo[7]: "GPIO Out [7]"
+
+  uio[0]: "Operand 2 [3]"
+  uio[1]: "Operand 2 [2]"
+  uio[2]: "Operand 2 [1]"
+  uio[3]: "Operand 2 [0]"
+  uio[4]: "Operand 1 [3]"
+  uio[5]: "Operand 1 [2]"
+  uio[6]: "Operand 1 [1]"
+  uio[7]: "Operand 1 [0]"
+
+dependencies:
+  - sfram
