@@ -15,43 +15,67 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          submodules: recursive
           fetch-depth: 0
+          submodules: recursive
 
-      - name: Update submodules
+      - name: Fetch and verify pinned commits
         shell: bash
         run: |
           set -euo pipefail
 
-          # Update tt-support-tools
-          git -C tt fetch --depth=1 \
+          update_submodule() {
+            local path="$1"
+            local url="$2"
+            local sha="$3"
+
+            echo "::group::Updating $path"
+
+            # Fetch the requested commit. Some servers reject unadvertised SHAs.
+            if ! git -C "$path" fetch "$url" "$sha"; then
+              echo "::error::Unable to fetch $sha from $url"
+              echo "The commit may be unreachable or not advertised by the remote."
+              return 1
+            fi
+
+            # Verify exact commit identity.
+            actual=$(git -C "$path" rev-parse FETCH_HEAD)
+
+            if [[ "$actual" != "$sha" ]]; then
+              echo "::error::Expected $sha but fetched $actual"
+              return 1
+            fi
+
+            git -C "$path" checkout --detach "$actual"
+
+            echo "Checked out $actual"
+            echo "::endgroup::"
+          }
+
+          update_submodule \
+            tt \
             https://github.com/TinyTapeout/tt-support-tools \
-            01d5d28
+            01d5d2814fa9dd61e9d211e0b235a4a592a9316a
 
-          git -C tt checkout --detach FETCH_HEAD
-
-          # Update tt-multiplexer
-          git -C tt-multiplexer fetch --depth=1 \
+          update_submodule \
+            tt-multiplexer \
             https://github.com/TinyTapeout/tt-multiplexer \
-            aab1e27
-
-          git -C tt-multiplexer checkout --detach FETCH_HEAD
-
-          # Record updated submodule references
-          git add tt tt-multiplexer
+            aab1e278ef8e10eaa78b30369438c86107d02a8b
 
       - name: Commit and push
         shell: bash
         run: |
           set -euo pipefail
 
-          if git diff --cached --quiet; then
-            echo "No submodule updates detected."
-            exit 0
-          fi
-
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
+          git add tt tt-multiplexer
+
+          if git diff --cached --quiet; then
+            echo "Submodules already point to the requested commits."
+            exit 0
+          fi
+
           git commit -m "Update tt and tt-multiplexer"
-          git push origin HEAD:${GITHUB_REF_NAME}
+
+          git push origin "HEAD:${GITHUB_REF_NAME}"
