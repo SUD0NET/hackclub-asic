@@ -1,7 +1,8 @@
 [submodule "tt-multiplexer"]
 	path = tt-multiplexer
 	url = https://github.com/TinyTapeout/tt-multiplexer
-	branch = ttgf26c
+	branch = aab1e27
 [submodule "tt"]
 	path = tt
 	url = https://github.com/TinyTapeout/tt-support-tools
+	branch = 01d5d28
