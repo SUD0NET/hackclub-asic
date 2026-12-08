@@ -27,7 +27,7 @@ jobs:
       - name: checkout repo
         uses: actions/checkout@v6
         with:
-          submodules: recursive
+          submodules: false
           fetch-depth: 0
 
       # Nix 2.35.0 (2026-07-13) added an isShallow() guard throwing
