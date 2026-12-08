@@ -11,7 +11,7 @@
      1339        - public wire bits
         8        - ports
        43        - port bits
-    14196 2.73E+05 cells
+    14197 2.73E+05 cells
        65 1.14E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
         5   98.784   gf180mcu_fd_sc_mcu7t5v0__and2_2
         1   37.318   gf180mcu_fd_sc_mcu7t5v0__and2_4
@@ -74,6 +74,9 @@
         1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
         5  142.688   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
         2   105.37   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+        1        -   silicon_art_macro_m4
+
+   Area for cell type \silicon_art_macro_m4 is unknown!
 
    Chip area for module '\tt_um_triple_t_devEclipse2': 273126.784000
      of which used for sequential elements: 82335.366400 (30.15%)
