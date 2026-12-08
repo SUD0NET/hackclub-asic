@@ -18,6 +18,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           submodules: recursive
+          fetch-depth: 0
 
       - name: Install Nix and configure FOSSi cache
         uses: cachix/install-nix-action@v31
