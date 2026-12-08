@@ -28,6 +28,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           submodules: recursive
+          fetch-depth: 0
 
       # Nix 2.35.0 (2026-07-13) added an isShallow() guard throwing
       # "is a shallow Git repository, so 'revCount' is not available".
