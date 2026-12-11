@@ -49,3 +49,6 @@ The chip is a uses a 1x2 tile space (roughy 329 µm × 325 µm) in the GF180MCU 
 ![alt text](image.png)
 [3D Layout View](https://gds-viewer.tinytapeout.com/?pdk=gf180mcuD&model=https%3A%2F%2Falexkaimcneill.github.io%2FKai-8-bit-CPU%2Ftinytapeout.oas)
 
+# FPGA Testing
+I tested my ASIC using FPGAs Online (https://fpgas.online), and fortunately it passed on the first test, though setup took a while. Below is a screenshot of my test results.
+<img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/eec77052-76be-40b5-9d55-4163447e6144" />
