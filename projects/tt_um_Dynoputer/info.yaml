@@ -22,7 +22,7 @@ project:
     - "CPU32_Core.v"
     - "SRAM_Wrapper.v"
     - "SPI_Programmer.v"
-    - "UART_TX.v"
+    - "UART.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
@@ -51,9 +51,9 @@ pinout:
   uio[0]: "cpu_halt"
   uio[1]: "out_sig"
   uio[2]: "prog_active"
-  uio[3]: "mem_ready"
+  uio[3]: "in_d1"
   uio[4]: "uart_tx"
-  uio[5]: "in_d1"
+  uio[5]: "uart_rx"
   uio[6]: "in_d2"
   uio[7]: "in_d3"
 
