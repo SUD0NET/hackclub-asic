@@ -1,0 +1,51 @@
+150. Printing statistics.
+
+=== tt_um_vuktacic_vcpu ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1697        - wires
+     1732        - wire bits
+      358        - public wires
+      393        - public wire bits
+        8        - ports
+       43        - port bits
+     1713 4.73E+04 cells
+       29  509.286   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        6  131.712   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        2   48.294   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       28  614.656   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       63 1.11E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       13  313.914   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       15  460.992   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       36  711.245   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        5   65.856   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       78  684.902   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      350 2.23E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       18  592.704   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       64  4495.77   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      379 4.16E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       34  522.458   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       15  296.352   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       96 1.26E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       11  193.178   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        8  175.616   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       23  504.896   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      355 6.23E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       13  285.376   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        4   96.589   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       13  342.451   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        8  140.493   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        6  131.712   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        5   43.904   gf180mcu_fd_sc_mcu7t5v0__tieh
+        6   52.685   gf180mcu_fd_sc_mcu7t5v0__tiel
+        2   57.075   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       23  605.875   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        1    50.49   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_vuktacic_vcpu': 47280.217600
+     of which used for sequential elements: 22281.280000 (47.13%)
+
