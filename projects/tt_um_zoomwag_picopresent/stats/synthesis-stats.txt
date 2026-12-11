@@ -1,0 +1,48 @@
+155. Printing statistics.
+
+=== tt_um_zoomwag_picopresent ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     2529        - wires
+     2564        - wire bits
+      524        - public wires
+      559        - public wire bits
+        8        - ports
+       43        - port bits
+     2545 6.71E+04 cells
+       15  263.424   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       10   219.52   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        4   96.589   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       15   329.28   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      172 3.02E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+      109 2.15E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      296  2.6E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      516 3.28E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       89 2.93E+03   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+        1   70.246   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      297 3.26E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       42  645.389   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        4   79.027   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      254 3.35E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       17  298.547   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+      143 3.14E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      262  4.6E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       20  526.848   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       20  482.944   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       42 1.11E+03   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       26  456.602   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        1   26.342   gf180mcu_fd_sc_mcu7t5v0__or4_1
+       23  201.958   gf180mcu_fd_sc_mcu7t5v0__tiel
+       59 1.68E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       81 2.13E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+
+   Chip area for module '\tt_um_zoomwag_picopresent': 67133.606400
+     of which used for sequential elements: 32848.972800 (48.93%)
+
