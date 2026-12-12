@@ -11,7 +11,7 @@
       589        - public wire bits
         8        - ports
        43        - port bits
-     3429 8.17E+04 cells
+     3430 8.17E+04 cells
         2        -   gf180mcu_fd_ip_sram__sram512x8m8wm1
       118 2.07E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
        43  943.936   gf180mcu_fd_sc_mcu7t5v0__and3_1
@@ -44,8 +44,10 @@
        26  741.978   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
       108 2.84E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
         6  302.938   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+        1        -   voxel8_art
 
    Area for cell type \gf180mcu_fd_ip_sram__sram512x8m8wm1 is unknown!
+   Area for cell type \voxel8_art is unknown!
 
    Chip area for module '\tt_um_Voxel8': 81692.172800
      of which used for sequential elements: 32721.651200 (40.05%)
