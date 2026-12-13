@@ -1,4 +1,4 @@
-160. Printing statistics.
+161. Printing statistics.
 
 === tt_um_Dynoputer ===
 
@@ -11,7 +11,9 @@
      1684        - public wire bits
         8        - ports
        43        - port bits
-    10191 2.67E+05 cells
+    10193 2.67E+05 cells
+        1        -   art_bottom
+        1        -   art_top
       141 2.48E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
        69 1.51E+03   gf180mcu_fd_sc_mcu7t5v0__and3_1
       121 2.92E+03   gf180mcu_fd_sc_mcu7t5v0__and4_1
@@ -48,6 +50,8 @@
         4        -   gf180mcu_ocd_ip_sram__sram256x8m8wm1
 
    Area for cell type \gf180mcu_ocd_ip_sram__sram256x8m8wm1 is unknown!
+   Area for cell type \art_top is unknown!
+   Area for cell type \art_bottom is unknown!
 
    Chip area for module '\tt_um_Dynoputer': 266697.043200
      of which used for sequential elements: 116903.180800 (43.83%)
