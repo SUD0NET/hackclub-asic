@@ -1,0 +1,57 @@
+# Tiny Tapeout project information
+project:
+  title:        "morphatn-asic"      # Project title
+  author:       "ranveer gill"      # Your name
+  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  description:  "asic ver or morphatn"      # One line description of what your project does
+  language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
+  clock_hz:     100000       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 340x160 uM.
+  tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 3x4 or 4x4
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_ranveerlabs_morphatn"
+
+  # List your project's source files here.
+  # Source files must be in ./src and you must list each source file separately, one per line.
+  # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
+  source_files:
+    - "project.v"
+    - "cpu.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "query bit 0"
+  ui[1]: "query bit 1"
+  ui[2]: "query bit 2"
+  ui[3]: "query bit 3 (sign)"
+  ui[4]: "key bit 0"
+  ui[5]: "key bit 1"
+  ui[6]: "key bit 2"
+  ui[7]: "key bit 3 (sign)"
+
+  # Outputs
+  uo[0]: "accumulator bit 0"
+  uo[1]: "accumulator bit 1"
+  uo[2]: "accumulator bit 2"
+  uo[3]: "accumulator bit 3"
+  uo[4]: "accumulator bit 4"
+  uo[5]: "accumulator bit 5"
+  uo[6]: "accumulator bit 6"
+  uo[7]: "accumulator bit 7"
+
+  # Bidirectional pins
+  uio[0]: "start input"
+  uio[1]: "accumulator bit 8"
+  uio[2]: "accumulator bit 9 (sign)"
+  uio[3]: "busy output"
+  uio[4]: "done output"
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+# Do not change!
+yaml_version: 6
