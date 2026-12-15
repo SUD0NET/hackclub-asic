@@ -1,0 +1,37 @@
+From ce72d804eff378355f8d389f9cdca265ed82b6e1 Mon Sep 17 00:00:00 2001
+From: Uri Shaked <uri@urishaked.com>
+Date: Mon, 7 Dec 2026 11:09:25 +0100
+Subject: [PATCH] py/tt/utils: Allow an override file to remove a key with
+ 'null'
+
+Setting a key to null ('key: null' or 'key: ~') in a later file of TT_CONFIG now removes it from the merged config instead of storing None, at any depth. This lets a shuttle replace a logo from the base config, e.g. drop tt_logo_corner_tr and add its own corner logo.
+---
+ py/tt/utils.py | 12 ++++++++++--
+ 1 file changed, 10 insertions(+), 2 deletions(-)
+
+diff --git a/py/tt/utils.py b/py/tt/utils.py
+index 76aa712..faa4fc0 100644
+--- a/py/tt/utils.py
++++ b/py/tt/utils.py
+@@ -59,8 +59,16 @@ class ConfigNode:
+ 
+ 	def update_from_dict(self, upd_dict):
+ 		for k, nv in upd_dict.items():
+-			if k not in self:
+-				self[k] = nv
++			if nv is None:
++				# 'key: null' removes the key (at any depth)
++				self._cfg.pop(k, None)
++			elif k not in self:
++				if isinstance(nv, dict):
++					# Merge into an empty node so nested nulls are dropped too
++					self[k] = {}
++					self[k].update_from_dict(nv)
++				else:
++					self[k] = nv
+ 			else:
+ 				cv = self._cfg[k]
+ 				if isinstance(cv, ConfigNode):
+-- 
+2.53.0
+

@@ -18,6 +18,10 @@ jobs:
         with:
           submodules: recursive
 
+      # Needed by mux_overrides.yaml (see mux_overlay/)
+      - name: Apply tt-multiplexer overlay
+        run: ./mux_overlay/apply.sh
+
       - name: setup python
         uses: actions/setup-python@v6
         with:

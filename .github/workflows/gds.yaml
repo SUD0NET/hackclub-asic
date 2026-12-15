@@ -35,6 +35,10 @@ jobs:
       - name: Unshallow the tt-multiplexer submodule
         run: git -C tt-multiplexer fetch --unshallow
 
+      # Hack Club logo, wafer.space marker and config patches (see mux_overlay/)
+      - name: Apply tt-multiplexer overlay
+        run: ./mux_overlay/apply.sh
+
       - name: Free Disk Space (Ubuntu)
         uses: jlumbroso/free-disk-space@main
         with:
