@@ -21,6 +21,12 @@ First, make sure that you have checked out the submodules:
 git submodule update --init
 ```
 
+Then apply the Hack Club overlay to `tt-multiplexer`. It adds the Hack Club logo and backports a config patch that `mux_overrides.yaml` relies on (see `mux_overlay/apply.sh`):
+
+```bash
+./mux_overlay/apply.sh
+```
+
 Then install all the Python dependencies. You may want to use a virtual enviroment (venv or similar).
 
 ```bash
