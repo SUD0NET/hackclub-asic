@@ -1,0 +1,51 @@
+155. Printing statistics.
+
+=== tt_um_nanosilicon ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      920        - wires
+      955        - wire bits
+      175        - public wires
+      210        - public wire bits
+        8        - ports
+       43        - port bits
+      936 2.68E+04 cells
+       24  421.478   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       10   219.52   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        3   72.442   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       47 1.03E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       35  614.656   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       10  241.472   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       13  399.526   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       23  454.406   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        1   13.171   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       44  386.355   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      178 1.13E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+      126 4.15E+03   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+        9  632.218   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+       82  900.032   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       20  307.328   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        7  138.298   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+       99  1.3E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       16  280.986   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       26  570.752   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       53  930.765   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       17  447.821   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       26  570.752   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        4   96.589   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        4   105.37   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       13  228.301   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
+       14  122.931   gf180mcu_fd_sc_mcu7t5v0__tiel
+        4   114.15   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       17  447.821   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+        1    50.49   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_nanosilicon': 26799.001600
+     of which used for sequential elements: 11331.622400 (42.28%)
+
