@@ -83,6 +83,8 @@ jobs:
 
   deploy_pages:
     needs: build_datasheet
+    # The github-pages environment only accepts deployments from main
+    if: github.ref == 'refs/heads/main'
 
     permissions:
       pages: write
