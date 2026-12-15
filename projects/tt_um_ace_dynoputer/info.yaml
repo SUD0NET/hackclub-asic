@@ -1,0 +1,66 @@
+# Tiny Tapeout project information
+project:
+  title:        "AceputerV2 + DynoPuter"
+  author:       "Steven Xie & Johnny Chen"
+  discord:      ""
+  description:  "Dual standalone 16-bit CORDIC CPU (AceputerV2) + 32-bit RISC CPU (DynoPuter) sharing 1KB GF180 SRAM"
+  language:     "Verilog"
+  clock_hz:     10000000
+
+  # How many tiles your design occupies?
+  tiles: "4x4"
+
+  # Your top module name must start with "tt_um_".
+  top_module:  "tt_um_ace_dynoputer"
+
+  # Source files must be in ./src and listed separately.
+  source_files:
+    - "ace_defines.vh"
+    - "defines.vh"
+    - "project.v"
+    - "ace_top.v"
+    - "Core16.v"
+    - "control_unit.v"
+    - "alu.v"
+    - "cordic_accelerator.v"
+    - "SPI_ctrl.v"
+    - "dyno_top.v"
+    - "CPU32_Core.v"
+    - "SPI_Programmer.v"
+    - "UART.v"
+    - "shared_sram_wrapper.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+pinout:
+  # Inputs
+  ui[0]: "ace: spi_sclk / dyno: spi_cs_n"
+  ui[1]: "ace: spi_cs_n / dyno: spi_sclk"
+  ui[2]: "ace: qspi_mosi0 / dyno: spi_mosi"
+  ui[3]: "ace: qspi_mosi1 / dyno: cpu_en"
+  ui[4]: "ace: qspi_mosi2 / dyno: byte_select0"
+  ui[5]: "ace: qspi_mosi3 / dyno: byte_select1"
+  ui[6]: "dyno: debug_select"
+  ui[7]: "core_sel (0=AceputerV2, 1=DynoPuter)"
+
+  # Outputs
+  uo[0]: "ace: qspi_miso0 / dyno: out_d0"
+  uo[1]: "ace: qspi_miso1 / dyno: out_d1"
+  uo[2]: "ace: qspi_miso2 / dyno: out_d2"
+  uo[3]: "ace: qspi_miso3 / dyno: out_d3"
+  uo[4]: "dyno: out_d4"
+  uo[5]: "dyno: out_d5"
+  uo[6]: "dyno: out_d6"
+  uo[7]: "dyno: out_d7"
+
+  # Bidirectional pins
+  uio[0]: "dyno: cpu_halt"
+  uio[1]: "dyno: out_sig"
+  uio[2]: "dyno: prog_active"
+  uio[3]: "dyno: in_d1"
+  uio[4]: "dyno: uart_tx"
+  uio[5]: "dyno: uart_rx"
+  uio[6]: "dyno: in_d2"
+  uio[7]: "dyno: in_d3"
+
+# Do not change!
+yaml_version: 6
