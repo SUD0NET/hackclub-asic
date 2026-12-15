@@ -24,10 +24,10 @@ project:
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: "px col 7 (r) / DEBUB dig bit 0"
-  ui[1]: "px col 6 / DEBUB dig bit 1"
-  ui[2]: "px col 5 / DEBUB dig bit 2"
-  ui[3]: "px col 4 / DEBUB dig bit 3"
+  ui[0]: "px col 7 (r) / DEBUG digit bit 0"
+  ui[1]: "px col 6 / DEBUG digit bit 1"
+  ui[2]: "px col 5 / DEBUG digit bit 2"
+  ui[3]: "px col 4 / DEBUG digit bit 3"
   ui[4]: "px col 3"
   ui[5]: "px col 2"
   ui[6]: "px col 1"
@@ -44,10 +44,10 @@ pinout:
   uo[7]: "second best dig bit 3 / seg low conf / DEBUG score bit 7"
 
   # Bidirectional pins
-  uio[0]: "out confident bit 0"
-  uio[1]: "out confident bit 1"
-  uio[2]: "out confident bit 2"
-  uio[3]: "out confident bit 3"
+  uio[0]: "out confidence bit 0"
+  uio[1]: "out confidence bit 1"
+  uio[2]: "out confidence bit 2"
+  uio[3]: "out confidence bit 3"
   uio[4]: "out VALID result"
   uio[5]: "in seg mode"
   uio[6]: "in debug mode"
