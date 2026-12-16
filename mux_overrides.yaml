@@ -40,27 +40,30 @@ tt:
     # Each one fills a project tile slot in row 19 (the top row of the grid):
     #   HACK CLUB on columns 0-3 (top left), DEEP AI on columns 5-7 (top right).
     # Column 4 is a project slot (modules.yaml pins nanosilicon there).
-    # Positions are the slots' lower-left corners in die coordinates.
-    # mux_overlay/check_reserved_tiles.py fails the build if a project lands here.
+    # Positions are the slots' lower-left corners in die coordinates. A slot is
+    # the project's power switch plus the project, so on the left half (switch
+    # on the left) it starts 14.56 um left of where a project macro sits.
+    # mux_overlay/check_reserved_tiles.py fails the build if a project lands here
+    # or if a letter tile doesn't sit exactly on its slot.
     hackclub_art_tile_ha:
       width: 361200
       height: 160720
-      x: { offset: 465920 }
+      x: { offset: 451360 }
       y: { offset: 4453120 }
     hackclub_art_tile_ck:
       width: 361200
       height: 160720
-      x: { offset: 830480 }
+      x: { offset: 815920 }
       y: { offset: 4453120 }
     hackclub_art_tile_cl:
       width: 361200
       height: 160720
-      x: { offset: 1195040 }
+      x: { offset: 1180480 }
       y: { offset: 4453120 }
     hackclub_art_tile_ub:
       width: 361200
       height: 160720
-      x: { offset: 1559600 }
+      x: { offset: 1545040 }
       y: { offset: 4453120 }
     deepai_art_tile_de:
       width: 361200
