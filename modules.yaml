@@ -6,3 +6,10 @@ modules:
   - name: 'factory_test' # Factory test module, address 1
     mux_id: 0
     blk_id: 1
+  # Row 19 (the top row of the tile grid) holds the letter tiles: HACK CLUB on
+  # columns 0-3 and DEEP AI on columns 5-7, see mux_overrides.yaml. The placer
+  # fills row 19 left to right, so pin this project to the one slot left over,
+  # column 4. Remove this entry if the project is removed from the shuttle.
+  - name: 'nanosilicon'
+    mux_id: 19
+    blk_id: 1

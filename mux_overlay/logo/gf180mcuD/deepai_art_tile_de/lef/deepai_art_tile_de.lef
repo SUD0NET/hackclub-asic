@@ -1,0 +1,21 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO deepai_art_tile_de
+  CLASS BLOCK ;
+  FOREIGN deepai_art_tile_de ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 361.200 BY 160.720 ;
+  OBS
+      LAYER Metal1 ;
+        RECT 0.000 0.000 361.200 160.720 ;
+      LAYER Metal2 ;
+        RECT 0.000 0.000 361.200 160.720 ;
+      LAYER Metal3 ;
+        RECT 0.000 0.000 361.200 160.720 ;
+      LAYER Metal4 ;
+        RECT 0.000 0.000 361.200 160.720 ;
+  END
+END deepai_art_tile_de
+END LIBRARY
