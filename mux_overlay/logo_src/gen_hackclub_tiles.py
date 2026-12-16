@@ -30,8 +30,13 @@ PREFIX = "hackclub_art_tile_"
 
 # One gf180mcuD project tile slot (cfg tt.block), in um
 TILE_W, TILE_H = 361.2, 160.72
-CAP_HEIGHT = 120  # um
+# um. Stroke width scales with cap height; at 103 um the widest stroke (the joint
+# of the K) is ~28 um, under the 30 um slotting limit below. 104-110 um land within
+# 0.5 um of the limit on the 1 um PIXEL grid, and 120 um failed precheck (~32 um).
+CAP_HEIGHT = 103
 MARGIN = 6  # um, minimum distance from letters to the tile edge
+# um, MSLOT1.1-MSLOT4.1: metal wider than this in both directions needs slots
+MAX_METAL_WIDTH = 30
 
 METAL_LAYERS = [(34, 0), (36, 0), (42, 0), (46, 0)]  # Metal1-Metal4, no Metal5
 LEF_LAYERS = ["Metal1", "Metal2", "Metal3", "Metal4"]
@@ -65,6 +70,17 @@ def tile_mask(text: str, font_path: str) -> Image.Image:
     return fix_diagonals(mask)
 
 
+def too_wide(region: db.Region, dbu: float) -> db.Region:
+    """Parts of `region` wider than MAX_METAL_WIDTH in both x and y.
+
+    Same derivation as the MSLOT.1 rule in the gf180mcuD KLayout deck
+    (libs.tech/klayout/tech/drc/rule_decks/mslot.drc): an opening by a
+    MAX_METAL_WIDTH square, one axis at a time.
+    """
+    h = int(round(MAX_METAL_WIDTH / 2 / dbu))
+    return region.sized(0, -h, 2).sized(-h, 0, 2).sized(0, h, 2).sized(h, 0, 2)
+
+
 def write_tile(text: str, font_path: str, out_base: pathlib.Path):
     name = PREFIX + text.lower()
 
@@ -77,6 +93,11 @@ def write_tile(text: str, font_path: str, out_base: pathlib.Path):
     region.move(0, int(round((TILE_H - int(TILE_H / PIXEL) * PIXEL) / layout.dbu)))
     inner = db.Box(*(int(round(v / layout.dbu)) for v in (MARGIN, MARGIN, TILE_W - MARGIN, TILE_H - MARGIN)))
     assert (region - db.Region(inner)).is_empty(), f"{name}: letters closer than {MARGIN} um to the edge"
+    wide = too_wide(region, layout.dbu)
+    if not wide.is_empty():
+        boxes = ", ".join(str(p.bbox().to_dtype(layout.dbu)) for p in wide.each())
+        sys.exit(f"{name}: strokes wider than {MAX_METAL_WIDTH} um would need metal slots "
+                 f"(MSLOT.1), lower CAP_HEIGHT: {boxes}")
 
     pieces = region.decompose_convex_to_region(db.Polygon.PO_horizontal)
     assert all(p.holes() == 0 for p in pieces.each())
