@@ -32,7 +32,7 @@ jobs:
       - name: Update caravel configuration
         run: python ./tt/configure.py --update-shuttle
 
-      - name: Check the Hack Club letter tiles are not covered by a project
+      - name: Check the letter tiles are not covered by a project
         run: python ./mux_overlay/check_reserved_tiles.py
 
       - name: upload shuttle_index.json

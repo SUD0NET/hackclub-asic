@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """
-Generate the "HACK CLUB" letter tiles for gf180mcuD (GDS + LEF + blackbox Verilog).
+Generate the letter tiles for gf180mcuD (GDS + LEF + blackbox Verilog).
 
-Four macros, each the size of one project tile and holding two bold capitals:
-HA | CK | CL | UB. They go in the four top-right tile slots (row 19, columns 4-7),
-see mux_overrides.yaml.
+Each macro is the size of one project tile and holds two bold capitals:
+  - "HACK CLUB": HA | CK | CL | UB, top-left tile slots (row 19, columns 0-3)
+  - "DEEP AI":   DE | EP | AI,      top-right tile slots (row 19, columns 5-7)
+See mux_overrides.yaml for the placement.
 
 The letters are drawn on Metal1-Metal4 only: inside the tile grid the top-level
 power straps run on Metal5, so artwork there would short the power grid (the
@@ -25,8 +26,11 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from gen_hackclub_logo import BOUNDARY_LAYER, MORPH, PIXEL, fix_diagonals, mask_to_region  # noqa: E402
 
-TILES = ["HA", "CK", "CL", "UB"]
-PREFIX = "hackclub_art_tile_"
+# Macro name prefix -> tiles, two letters each
+WORDS = {
+    "hackclub_art_tile_": ["HA", "CK", "CL", "UB"],
+    "deepai_art_tile_": ["DE", "EP", "AI"],
+}
 
 # One gf180mcuD project tile slot (cfg tt.block), in um
 TILE_W, TILE_H = 361.2, 160.72
@@ -81,8 +85,8 @@ def too_wide(region: db.Region, dbu: float) -> db.Region:
     return region.sized(0, -h, 2).sized(-h, 0, 2).sized(0, h, 2).sized(h, 0, 2)
 
 
-def write_tile(text: str, font_path: str, out_base: pathlib.Path):
-    name = PREFIX + text.lower()
+def write_tile(prefix: str, text: str, font_path: str, out_base: pathlib.Path):
+    name = prefix + text.lower()
 
     layout = db.Layout()
     layout.dbu = 0.001
@@ -141,8 +145,9 @@ def main():
     ap.add_argument("--font", default=DEFAULT_FONT, help="bold TrueType font")
     ap.add_argument("--out", type=pathlib.Path, default=here.parent / "logo" / "gf180mcuD")
     args = ap.parse_args()
-    for text in TILES:
-        write_tile(text, args.font, args.out)
+    for prefix, tiles in WORDS.items():
+        for text in tiles:
+            write_tile(prefix, text, args.font, args.out)
 
 
 if __name__ == "__main__":
